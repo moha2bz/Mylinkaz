@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Delivery Links</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+/* VIDEO BACKGROUND */
+
+video{
+position:fixed;
+right:0;
+bottom:0;
+min-width:100%;
+min-height:100%;
+z-index:-1;
+object-fit:cover;
+}
+
+/* CENTER CARD */
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:20px;
+text-align:center;
+width:320px;
+color:white;
+
+box-shadow:0 20px 50px rgba(0,0,0,0.5);
+animation:float 4s ease-in-out infinite;
+}
+
+/* FLOATING 3D EFFECT */
+
+@keyframes float{
+0%{transform:translate(-50%,-50%) translateY(0);}
+50%{transform:translate(-50%,-50%) translateY(-15px);}
+100%{transform:translate(-50%,-50%) translateY(0);}
+}
+
+h1{
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:25px;
+opacity:0.8;
+}
+
+/* BUTTONS */
+
+.links a{
+display:block;
+margin:10px 0;
+padding:15px;
+border-radius:10px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.instagram{background:#E4405F;}
+.facebook{background:#1877F2;}
+.snapchat{background:#FFFC00;color:black;}
+.tiktok{background:black;}
+.whatsapp{background:#25D366;}
+
+.links a:hover{
+transform:scale(1.1) rotateX(10deg);
+box-shadow:0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* MOTORCYCLE ANIMATION */
+
+.bike{
+position:absolute;
+bottom:80px;
+left:-200px;
+font-size:60px;
+animation:ride 12s linear infinite;
+}
+
+@keyframes ride{
+0%{left:-200px; transform:rotate(0deg);}
+50%{transform:rotate(10deg);}
+100%{left:110%; transform:rotate(0deg);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND VIDEO -->
+<video autoplay muted loop>
+<source src="https://cdn.coverr.co/videos/coverr-motorcycle-on-road-1571/1080p.mp4" type="video/mp4">
+</video>
+
+<!-- MOTORCYCLE -->
+<div class="bike">🏍️</div>
+<!-- CONTENT -->
+<div class="container">
+
+<h1>My Delivery Service</h1>
+<p>Find me on all platforms</p>
+
+<div class="links">
+
+<a class="instagram" href="https://instagram.com/az77med">Instagram</a>
+<a class="facebook" href="https://facebook.com/ahmed.az">Facebook</a>
+<a class="snapchat" href="https://snapchat.com/add/meed.2bz">Snapchat</a>
+<a class="tiktok" href="https://tiktok.com/@meed.2bz">TikTok</a>
+<a class="whatsapp" href="https://wa.me/213561594045">WhatsApp</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
